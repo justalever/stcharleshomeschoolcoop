@@ -972,9 +972,10 @@
           <a href="#rules">Guidelines</a>
           <a href="#expect">What to Expect</a>
           <a href="#contact">Contact</a>
+          <a href="https://st-charles-homeschool.printify.me" target="_blank">Shop</a>
           <a href="https://band.us/n/a3a0bfX5f7wfT" target="_blank" rel="noopener">Join on BAND</a>
         </div>
-        <div class="footer-copy">© 2025 St. Charles Homeschool Co-Op. All rights reserved.</div>
+        <div class="footer-copy">© <span id="year"></span> St. Charles Homeschool Co-Op. All rights reserved.</div>
       </div>
     </footer>
 
@@ -1010,6 +1011,9 @@
           }
         });
       });
+
+      // Auto-update copyright year
+      document.getElementById('year').textContent = new Date().getFullYear();
     </script>
   </body>
 </html>
