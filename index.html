@@ -310,6 +310,7 @@
       /* Rules */
       .rules-grid {
         display: grid;
+        grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
         margin-top: 2rem;
       }
@@ -543,6 +544,10 @@
 
       /* Tablet and below */
       @media (max-width: 768px) {
+        .rules-grid {
+          grid-template-columns: 1fr;
+        }
+
         .nav {
           display: none;
           position: absolute;
